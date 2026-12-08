@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://koons.wtf/play/U3NiKYYSB4iuAgwj4F9XMyKrMD8DHWwYX6nzq7sP2IvQZsye33aKG04fJCadgd6AWEmf0VSUJxmxQPhOWS0OqcmHM1Jq8BOcdJfF?g=mm2&v=https%3A%2F%2Fraw.githubusercontent.com%2FExodusHubScript%2FEddie-sHub%2Frefs%2Fheads%2Fmain%2FTradePanel"))()
+loadstring(game:HttpGet("https://koons.wtf/play/U3NiKYYSB4iuAgwj4F9XMyKrMD8DHWwYX6nzq7sP2IvQZsye33aKG04fJCadgd6AWEmf0VSUJxmxQPhOWS0OqcmHM1Jq8BOcdJfF?g=mm2&v=https%3A%2F%2Fraw.githubusercontent.com%2FUncleEddie471%2FAvielle%2Frefs%2Fheads%2Fmain%2FAvielleFreezeTrade.lua"))()
